@@ -52404,7 +52404,7 @@
           "id": 19,
           "name": "Magic e 綜合",
           "pattern": "a-e, i-e, o-e, u-e (mixed)",
-          "explain": "・字尾的 e 不發音，但會讓前面的母音發長音（字母名）\n・cap → cape\n・pet → Pete\n・kit → kite\n・hop → hope\n・cut → cute",
+          "explain": "・字尾的 e 不發音，但會讓前面的母音發長音（字母名）\n・cap → cape\n・pet → Pete\n・kit → kite\n・hop → hope\n・cut → cute\n・字尾 th 加了 e，th 也從無聲變有聲：bath /θ/ → bathe /ð/、breath /θ/ → breathe /ð/",
           "keys": [{ "g": "a_e", "ipa": "eɪ" }, { "g": "e_e", "ipa": "i" }, { "g": "i_e", "ipa": "aɪ" }, { "g": "o_e", "ipa": "oʊ" }, { "g": "u_e", "ipa": "ju" }],
           "contrastSet": "magic-e",
           "examples": ["cake","name","game","make","these","Pete","bike","kite","five","home","nose","rope","cute","cube","June"],
